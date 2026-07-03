@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nguyen%20Cong%20Ba&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Developer%20%7C%20Mobile%20Developer%20%7C%20UI%20Designer&descAlignY=55&descSize=16" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nguyen%20Cong%20Ba&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20Developer&descAlignY=55&descSize=16" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=600&lines=Hi+there!+I'm+Ba+%F0%9F%91%8B;Full-Stack+%26+Mobile+Developer;Building+real+products+for+real+users;From+idea+%E2%86%92+deployment+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=600&lines=Hi+there!+I'm+Ba+%F0%9F%91%8B;Full-Stack+Developer;Building+real+products+for+real+users;From+idea+%E2%86%92+deployment+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
@@ -21,12 +21,10 @@
 
 ```ts
 const ba = {
-  name:       "Nguyen Cong Ba",
-  location:   "Ho Chi Minh City, Vietnam 🇻🇳",
-  education:  "UIT – VNU HCMC · GPA 8.64/10 · Graduating Mar 2026",
-  roles:      ["Frontend Dev @ CloudGO", "Freelance Full-Stack Dev"],
-  interests:  ["Web Performance", "Clean UI/UX", "System Design"],
-  funFact:    "I self-manage VPS deployments — no DevOps needed 😎",
+  name: "Nguyen Cong Ba",
+  location: "Ho Chi Minh City, Vietnam 🇻🇳",
+  education: "UIT – VNU HCMC · GPA 8.64/10 · Graduating Mar 2026",
+  roles: ["Full-Stack Developer @ CloudGO", "Freelance Full-Stack Developer"],
 };
 ```
 
@@ -69,13 +67,34 @@ const ba = {
 
 <div align="center">
 
-| 🏷️ Project | 💡 Description | ⚙️ Stack |
-|---|---|---|
-| ☕ **[Café 157b](https://github.com/nguyenba16)** | QR ordering + real-time kitchen dashboard | React · Node · Socket.IO · VietQR |
-| 🌸 **[FloraVNU](https://floravnu.com)** | Multilingual flower ordering + chatbox | Next.js · Node · MongoDB · i18n |
-| 👗 **Elegante** | Fashion e-commerce + MoMo payment | Next.js · Spring Boot · OAuth2 |
-| 📱 **SuperApp CloudGO** | SaaS mobile app for 800+ businesses | Flutter · Bloc · Firebase |
-| 🌐 **Branding Websites** | 5+ live client sites (edu, law, wedding) | Next.js · Nginx · VPS · SSL |
+| 🏷️ Project                              | 💡 Description                            | ⚙️ Stack                          |
+| --------------------------------------- | ----------------------------------------- | --------------------------------- |
+| ☕ **[Café 157b]**                      | QR ordering + real-time kitchen dashboard | React · Node · Socket.IO · VietQR |
+| 🌸 **[FloraVNU](https://floravnu.com)** | Multilingual flower ordering + chatbox    | Next.js · Node · MongoDB · i18n   |
+| 👗 **Elegante**                         | Fashion e-commerce + MoMo payment         | Next.js · Spring Boot · OAuth2    |
+| 📱 **SuperApp CloudGO**                 | SaaS mobile app for 800+ businesses       | Flutter · Bloc · Firebase         |
+
+</div>
+
+---
+
+## 🌐 Live Client Websites
+
+> _Freelance · Full-Stack Developer & UI Designer · Dec 2025 – Present_
+
+<div align="center">
+
+| 🔗 Website                                                 | 🏢 Client Type           |
+| ---------------------------------------------------------- | ------------------------ |
+| [**ivynordic.edu.vn**](https://ivynordic.edu.vn)           | 🎓 Education Center      |
+| [**kimhaiphongsucuoi.com**](https://kimhaiphongsucuoi.com) | 💍 Wedding Service       |
+| [**nguyentrungtu.vn**](https://nguyentrungtu.vn)           | 👤 Personal Portfolio    |
+| [**khaihoanphong.com.vn**](https://khaihoanphong.com.vn)   | 🏠 Interior & Decoration |
+| [**dichvuphaplyvt.com**](https://dichvuphaplyvt.com)       | ⚖️ Law Firm              |
+
+</div>
+
+> Built with **Next.js SSR** for SEO · **i18n** Vietnamese/English · Self-managed **VPS** (Nginx + PM2 + SSL)
 
 </div>
 
@@ -93,6 +112,6 @@ const ba = {
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 
-*💬 Open to collaborations, freelance work & new opportunities!*
+_💬 Open to collaborations, freelance work & new opportunities!_
 
 </div>

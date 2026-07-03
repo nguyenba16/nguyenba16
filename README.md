@@ -36,15 +36,15 @@ const nguyencongba = {
 
 **Frontend**
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,flutter,tailwind,html,css&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,flutter,tailwind,html,css&theme=dark&titles=true)](https://skillicons.dev)
 
 **Backend & Database**
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql,firebase&theme=dark&titles=true)](https://skillicons.dev)
 
 **DevOps & Tools**
 
-[![My Skills](https://skillicons.dev/icons?i=linux,nginx,github,githubactions,figma,vscode,postman,git&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=linux,nginx,github,githubactions,figma,vscode,postman,git&theme=dark&titles=true)](https://skillicons.dev)
 
 </div>
 

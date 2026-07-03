@@ -20,11 +20,11 @@
 ## 🧑‍💻 About Me
 
 ```ts
-const ba = {
+const nguyencongba = {
   name: "Nguyen Cong Ba",
   location: "Ho Chi Minh City, Vietnam 🇻🇳",
   education: "UIT – VNU HCMC · GPA 8.64/10 · Graduating Mar 2026",
-  roles: ["Full-Stack Developer @ CloudGO", "Freelance Full-Stack Developer"],
+  roles: ["Full-Stack Developer"],
 };
 ```
 
@@ -69,10 +69,11 @@ const ba = {
 
 | 🏷️ Project                              | 💡 Description                            | ⚙️ Stack                          |
 | --------------------------------------- | ----------------------------------------- | --------------------------------- |
-| ☕ **[Café 157b]**                      | QR ordering + real-time kitchen dashboard | React · Node · Socket.IO · VietQR |
-| 🌸 **[FloraVNU](https://floravnu.com)** | Multilingual flower ordering + chatbox    | Next.js · Node · MongoDB · i18n   |
-| 👗 **Elegante**                         | Fashion e-commerce + MoMo payment         | Next.js · Spring Boot · OAuth2    |
-| 📱 **SuperApp CloudGO**                 | SaaS mobile app for 800+ businesses       | Flutter · Bloc · Firebase         |
+| **Café 157b**                      | QR ordering + real-time kitchen dashboard | React · Node · Socket.IO · VietQR |
+| **vnuEats**                      | Food ordering  | Next.js · Node · Socket.IO |
+| **[FloraVNU](https://floravnu.com)** | Multilingual flower ordering + chatbox    | Next.js · Node · MongoDB · i18n   |
+| **Elegante**                         | Fashion e-commerce + MoMo payment         | Next.js · Spring Boot · OAuth2    |
+| **SuperApp CloudGO**                 | SaaS mobile app for 800+ businesses       | Flutter · Bloc · Firebase         |
 
 </div>
 
@@ -80,38 +81,27 @@ const ba = {
 
 ## 🌐 Live Client Websites
 
-> _Freelance · Full-Stack Developer & UI Designer · Dec 2025 – Present_
+> _Freelance · Full-Stack Developer & UI Designer
 
 <div align="center">
 
 | 🔗 Website                                                 | 🏢 Client Type           |
 | ---------------------------------------------------------- | ------------------------ |
-| [**ivynordic.edu.vn**](https://ivynordic.edu.vn)           | 🎓 Education Center      |
-| [**kimhaiphongsucuoi.com**](https://kimhaiphongsucuoi.com) | 💍 Wedding Service       |
-| [**nguyentrungtu.vn**](https://nguyentrungtu.vn)           | 👤 Personal Portfolio    |
-| [**khaihoanphong.com.vn**](https://khaihoanphong.com.vn)   | 🏠 Interior & Decoration |
-| [**dichvuphaplyvt.com**](https://dichvuphaplyvt.com)       | ⚖️ Law Firm              |
-
+| [**cafe157b.com**](https://cafe157b.com/)           | Cafe     |
+| [**ivynordic.edu.vn**](https://ivynordic.edu.vn)           | Education Center      |
+| [**kimhaiphongsucuoi.com**](https://kimhaiphongsucuoi.com) | Wedding Service       |
+| [**nguyentrungtu.vn**](https://nguyentrungtu.vn)           | Personal Portfolio    |
+| [**khaihoanphong.com.vn**](https://khaihoanphong.com.vn)   | Interior & Decoration |
+| [**dichvuphaplyvt.com**](https://dichvuphaplyvt.com)       | Law Firm              |
+| [**phiendichviet-thai.com**](https://www.phiendichviet-thai.com)       | Translation services              |
 </div>
 
 > Built with **Next.js SSR** for SEO · **i18n** Vietnamese/English · Self-managed **VPS** (Nginx + PM2 + SSL)
 
 </div>
-
----
-
-## 🐍 Contribution Graph
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/nguyenba16/nguyenba16/output/github-contribution-grid-snake-dark.svg" />
-</div>
-
----
-
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 
-_💬 Open to collaborations, freelance work & new opportunities!_
+_💬 Open to collaborations, freelance work and new opportunities!_
 
 </div>
